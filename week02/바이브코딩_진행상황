@@ -29,11 +29,11 @@
 역할: 세포 내 미세소관을 변질시켜 세포 파괴 유도
 조력 단백질 리스트: MAPT, GSK3B, CDK5, FYN, MAP2, TUBA1A, TUBB, MAP1B
 
-타깃 3: Neuroinflammation (신경 염증) | PDB ID: 1IK8
+타깃 3: 신경 염증 (Neuroinflammation, TNF/IL-1 중심) | PDB ID: 1IK8
 역할: 면역 세포 과활성화를 통한 뇌세포 손상 유발
 조력 단백질 리스트: TNF, IL1B, C1QA, NLRP3, IL6, CCL2, TREM2, CD33
 
-타깃 4: Synaptic Dysfunction (시냅스 기능 장애) | PDB ID: 1YI0
+타깃 4: 시냅스 기능 장애 (Synaptic Dysfunction, DLG4/SYT1 중심) | PDB ID: 1YI0
 역할: 신경세포 간 정보 전달 통로인 시냅스 파괴
 조력 단백질 리스트: DLG4, SYT1, SNAP25, PSD95, NRXN1, NLGN1, SV2A, VAMP2
 
