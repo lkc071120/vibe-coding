@@ -1,1 +1,16 @@
+vibe_coding_2~4는 각각 순서대로 알츠하이머병의 질병단백질인 다음 타깃들에 대한 것이다.
 
+타깃 : Tau (타우 단백질) | PDB ID: 1FG5
+역할: 세포 내 미세소관을 변질시켜 세포 파괴 유도
+조력 단백질 리스트: MAPT, GSK3B, CDK5, FYN, MAP2, TUBA1A, TUBB, MAP1B
+
+타깃 : 신경 염증 (Neuroinflammation, TNF/IL-1 중심) | PDB ID: 1IK8
+역할: 면역 세포 과활성화를 통한 뇌세포 손상 유발
+조력 단백질 리스트: TNF, IL1B, C1QA, NLRP3, IL6, CCL2, TREM2, CD33
+
+타깃 : 시냅스 기능 장애 (Synaptic Dysfunction, DLG4/SYT1 중심) | PDB ID: 1YI0
+역할: 신경세포 간 정보 전달 통로인 시냅스 파괴
+조력 단백질 리스트: DLG4, SYT1, SNAP25, PSD95, NRXN1, NLGN1, SV2A, VAMP2
+
+ 기존 코드의 입력 파트에서 target_id에 새로운 질병 단백질의 PDB ID를 넣고, candidate_list에 위에서 정리한 해당 질병단백질의 조력단백질 리스트를 입력하면, 새로운 질병단백질의 핵심 조력단백질을 찾는 코딩을 바로 진행할 수 있습니다.
+이러한 구조를 통해 하나의 코드로 알츠하이머병 내의 여러 질병단백질을 각각 분석할 수 있으며, 다양한 질병단백질에 대한 핵심 조력단백질을 빠르게 찾아낼 수 있는 범용적인 스크리닝 플랫폼으로서의 기능을 수행할 수 있습니다.
