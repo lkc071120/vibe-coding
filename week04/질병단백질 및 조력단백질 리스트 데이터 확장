@@ -12,7 +12,7 @@ CANDIDATES = ["1EXT", "3ALQ", "1ITB", "1ALU", "6NPY", "1UC6", "1IBC", "1PK6", "2
 
 타깃 4: 시냅스 기능 장애 (PSD-95 / DLG4)
 TARGET_PDB = "1BE9"
-CANDIDATES = ["1BYN", "1KIL", "1SFC", "1DN1", "3B3Q", "3BIW", "5H8F", "3JPW", "3KG2", "2VZ6", "1PK8", "4JRA", "1B8M", "1HCF", "1HRE", "1Q3O", "1DDV", "3BXJ", "4X3H", "3K2M", "3LM9", "1CLL", "1AUI", "1H4L", "1SHF", "2MZ7", "1Z0Q", "1LE2", "1CR8", "2FIC", "3ZYK", "3WSY", "1JFF", "1TUB", "6CVN", "1TVO", "1FMO", "3O96", "1YES", "1S3X"]
+CANDIDATES = ["1BYN", "1KIL", "1SFC", "3C98", "3B3Q", "3BIW", "5H8F", "3JPW", "3KG2", "2VZ6", "1PK8", "4JRA", "1B8M", "1HCF", "1HRE", "1Q3O", "1DDV", "3BXJ", "4X3H", "3K2M", "3LM9", "1CLL", "1AUI", "1H4L", "1SHF", "2MZ7", "1Z0Q", "1LE2", "1CR8", "2FIC", "3ZYK", "3WSY", "1JFF", "1TUB", "6CVN", "1TVO", "1FMO", "3O96", "1YES", "1S3X"]
 
 타깃 5: 지질 대사 및 독성 제거 장애 (APOE) 
 TARGET_PDB = "1LE2"
