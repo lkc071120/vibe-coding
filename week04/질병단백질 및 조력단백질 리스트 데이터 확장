@@ -1,3 +1,5 @@
+(week04에 있는 결과물들은 각각 다음 타깃들에 대한 바이브코딩 결과이다.)
+
 타깃 1: Amyloid-beta (Aβ42) 
 TARGET_PDB = "1Z0Q"
 CANDIDATES = ["1AAP", "1FKN", "5FN2", "5FN3", "4R12", "5FN4", "1LE2", "5ELI", "7ZET", "8E74", "3WSY", "2FIC", "3ZYK", "2G47", "1DMT", "1CR8", "6BE6", "1F41", "1G96", "1BV8", "1O86", "3DWB", "1L6J", "3CJJ", "1N7D", "1AV1", "1IOJ", "1O8T", "1TNF", "1ITB", "1ALU", "1YES", "1S3X", "1PIN", "1I09", "1H4L", "1SHF", "1JFF", "1TUB", "3B3Q"]
