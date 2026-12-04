@@ -2,33 +2,41 @@
 
 타깃 1: Amyloid-beta (Aβ42) 
 TARGET_PDB = "1Z0Q"
-CANDIDATES = ["1AAP", "1FKN", "5FN2", "5FN3", "4R12", "5FN4", "1LE2", "5ELI", "7ZET", "8E74", "3WSY", "2FIC", "3ZYK", "2G47", "1DMT", "1CR8", "6BE6", "1F41", "1G96", "1BV8", "1O86", "3DWB", "1L6J", "3CJJ", "1N7D", "1AV1", "1IOJ", "1O8T", "1TNF", "1ITB", "1ALU", "1YES", "1S3X", "1PIN", "1I09", "1H4L", "1SHF", "1JFF", "1TUB", "3B3Q"]
+CANDIDATES = ["1AAP", "1FKN", "5FN2", "5FN3", "4R12", "5FN4", "1LE2", "5ELI", "7ZET", "8E74", "3WSY", "2FIC", "3ZYK", "2G47", "1DMT", "1CR8", "6BE6", "1F41", "1G96", 
+"1BV8", "1O86", "3DWB", "1L6J", "3CJJ", "1N7D", "1AV1", "1IOJ", "1O8T", "1TNF", "1ITB", "1ALU", "1YES", "1S3X", "1PIN", "1I09", "1H4L", "1SHF", "1JFF", "1TUB", "3B3Q"]
 
 타깃 2: Tau (타우 단백질) 
 TARGET_PDB = "2MZ7"
-CANDIDATES = ["1I09", "1H4L", "1SHF", "1TVO", "2HAK", "2VZ6", "2IE4", "1PIN", "1YES", "1S3X", "2C2L", "1JFF", "1TUB", "6CVN", "3E2U", "2VX3", "4TWC", "3O96", "1FMO", "5O3L", "1UK5", "2K3W", "5EDU", "4I5I", "2FIC", "1CLL", "1AUI", "1SFC", "1BYN", "1KIL", "1DN1", "1PK8", "1B8M", "1HCF", "1LE2", "7ZET", "5ELI", "1CR8", "1PAU", "1G5M"]
+CANDIDATES = ["1I09", "1H4L", "1SHF", "1TVO", "2HAK", "2VZ6", "2IE4", "1PIN", "1YES", "1S3X", "2C2L", "1JFF", "1TUB", "6CVN", "3E2U", "2VX3", "4TWC", "3O96", "1FMO", 
+"5O3L", "1UK5", "2K3W", "5EDU", "4I5I", "2FIC", "1CLL", "1AUI", "1SFC", "1BYN", "1KIL", "1DN1", "1PK8", "1B8M", "1HCF", "1LE2", "7ZET", "5ELI", "1CR8", "1PAU", "1G5M"]
 
 타깃 3: 신경 염증 (TNF-α)
 TARGET_PDB = "1TNF"
-CANDIDATES = ["1EXT", "3ALQ", "1ITB", "1ALU", "6NPY", "1UC6", "1IBC", "1PK6", "2A73", "1DOL", "5ELI", "5IHB", "2Z65", "1SVC", "2YRQ", "2ILK", "1KLA", "1FG9", "1B2T", "4XT1", "3KRW", "4Z82", "1P8V", "5IKR", "1NSI", "1Z0Q", "1LE2", "7ZET", "1CR8", "8E74", "1PAU", "1JXQ", "1G5M", "1F16", "1J3S", "2JK4", "1P0F", "1YES", "1S3X", "1I09"]
+CANDIDATES = ["1EXT", "3ALQ", "1ITB", "1ALU", "6NPY", "1UC6", "1IBC", "1PK6", "2A73", "1DOL", "5ELI", "5IHB", "2Z65", "1SVC", "2YRQ", "2ILK", "1KLA", "1FG9", "1B2T", 
+"4XT1", "3KRW", "4Z82", "1P8V", "5IKR", "1NSI", "1Z0Q", "1LE2", "7ZET", "1CR8", "8E74", "1PAU", "1JXQ", "1G5M", "1F16", "1J3S", "2JK4", "1P0F", "1YES", "1S3X", "1I09"]
 
 타깃 4: 시냅스 기능 장애 (PSD-95 / DLG4)
 TARGET_PDB = "1BE9"
-CANDIDATES = ["1BYN", "1KIL", "1SFC", "3C98", "3B3Q", "3BIW", "5H8F", "3JPW", "3KG2", "2VZ6", "1PK8", "4JRA", "1B8M", "1HCF", "1HRE", "1Q3O", "1DDV", "3BXJ", "4X3H", "3K2M", "3LM9", "1CLL", "1AUI", "1H4L", "1SHF", "2MZ7", "1Z0Q", "1LE2", "1CR8", "2FIC", "3ZYK", "3WSY", "1JFF", "1TUB", "6CVN", "1TVO", "1FMO", "3O96", "1YES", "1S3X"]
+CANDIDATES = ["1BYN", "1KIL", "1SFC", "3C98", "3B3Q", "3BIW", "5H8F", "3JPW", "3KG2", "2VZ6", "1PK8", "4JRA", "1B8M", "1HCF", "1HRE", "1Q3O", "1DDV", "3BXJ", "4X3H", 
+"3K2M", "3LM9", "1CLL", "1AUI", "1H4L", "1SHF", "2MZ7", "1Z0Q", "1LE2", "1CR8", "2FIC", "3ZYK", "3WSY", "1JFF", "1TUB", "6CVN", "1TVO", "1FMO", "3O96", "1YES", "1S3X"]
 
 타깃 5: 지질 대사 및 독성 제거 장애 (APOE) 
 TARGET_PDB = "1LE2"
-CANDIDATES = ["1N7D", "1CR8", "1IJQ", "3A7Q", "5XJY", "8E74", "7R8D", "7ZET", "5ELI", "2OBD", "5TXF", "6E7K", "1AV1", "1BP1", "3F6K", "1L6J", "1IOJ", "1O8T", "2P4E", "3JD8", "1NEP", "2Q9F", "1AM9", "1HW8", "2Z65", "1Z0Q", "1AAP", "1FKN", "3WSY", "2FIC", "3ZYK", "2G47", "1DMT", "1TNF", "1ITB", "1ALU", "5IHB", "1PK6", "2A73", "1DOL"]
+CANDIDATES = ["1N7D", "1CR8", "1IJQ", "3A7Q", "5XJY", "8E74", "7R8D", "7ZET", "5ELI", "2OBD", "5TXF", "6E7K", "1AV1", "1BP1", "3F6K", "1L6J", "1IOJ", "1O8T", "2P4E", 
+"3JD8", "1NEP", "2Q9F", "1AM9", "1HW8", "2Z65", "1Z0Q", "1AAP", "1FKN", "3WSY", "2FIC", "3ZYK", "2G47", "1DMT", "1TNF", "1ITB", "1ALU", "5IHB", "1PK6", "2A73", "1DOL"]
 
 타깃 6: 미토콘드리아 손상 및 산화 스트레스 (SOD1) 
 TARGET_PDB = "1PU0"
-CANDIDATES = ["1P0F", "5OAT", "4I1F", "2JK4", "1J3S", "1G5M", "1F16", "1PAU", "1JXQ", "1DGF", "2F8A", "1QQ2", "4I5I", "3GLS", "4KBO", "1N0J", "1ERT", "2J3N", "2FLU", "1U6D", "3WN4", "3TQ6", "4BEJ", "5GO4", "6JFM", "1Z0Q", "2MZ7", "1LE2", "1TNF", "1ITB", "1ALU", "6NPY", "1IBC", "1SVC", "2YRQ", "1YES", "1S3X", "1I09", "1PIN", "2C2L"]
+CANDIDATES = ["1P0F", "5OAT", "4I1F", "2JK4", "1J3S", "1G5M", "1F16", "1PAU", "1JXQ", "1DGF", "2F8A", "1QQ2", "4I5I", "3GLS", "4KBO", "1N0J", "1ERT", "2J3N", "2FLU",
+"1U6D", "3WN4", "3TQ6", "4BEJ", "5GO4", "6JFM", "1Z0Q", "2MZ7", "1LE2", "1TNF", "1ITB", "1ALU", "6NPY", "1IBC", "1SVC", "2YRQ", "1YES", "1S3X", "1I09", "1PIN", "2C2L"]
 
 타깃 7: 콜린성 신경전달 저하 (AChE)
 TARGET_PDB = "4EY7"
-CANDIDATES = ["1P0I", "1Z0Q", "1AAP", "1FKN", "5FN2", "1LE2", "7ZET", "5ELI", "1CR8", "1DMT", "2G47", "2MZ7", "1I09", "1H4L", "1SHF", "1PIN", "1YES", "1S3X", "1JFF", "1TUB", "1TNF", "1ITB", "1ALU", "1PK6", "2A73", "1BE9", "1BYN", "1KIL", "1SFC", "3B3Q", "3BIW", "5H8F", "3JPW", "1B8M", "1HCF", "1PU0", "1P0F", "1J3S", "1PAU", "1DGF"]
+CANDIDATES = ["1P0I", "1Z0Q", "1AAP", "1FKN", "5FN2", "1LE2", "7ZET", "5ELI", "1CR8", "1DMT", "2G47", "2MZ7", "1I09", "1H4L", "1SHF", "1PIN", "1YES", "1S3X", "1JFF", 
+"1TUB", "1TNF", "1ITB", "1ALU", "1PK6", "2A73", "1BE9", "1BYN", "1KIL", "1SFC", "3B3Q", "3BIW", "5H8F", "3JPW", "1B8M", "1HCF", "1PU0", "1P0F", "1J3S", "1PAU", "1DGF"]
 
 타깃 8: 자가포식 및 단백질 분해 장애 (SQSTM1 / p62)
 TARGET_PDB = "2K3W"
-CANDIDATES = ["1UBQ", "3VT9", "2ZJD", "4N3W", "5O3L", "1YES", "1S3X", "2C2L", "5EDU", "4I5I", "2MZ7", "1Z0Q", "1LE2", "7ZET", "5ELI", "8E74", "3WSY", "2FIC", "3ZYK", "1CR8", "1PU0", "1P0F", "5OAT", "4I1F", "2JK4", "1J3S", "1G5M", "1F16", "1PAU", "1JXQ", "1TNF", "6NPY", "1UC6", "1IBC", "2Z65", "1SVC", "2YRQ", "1BE9", "1BYN", "1PK8"]
+CANDIDATES = ["1UBQ", "3VT9", "2ZJD", "4N3W", "5O3L", "1YES", "1S3X", "2C2L", "5EDU", "4I5I", "2MZ7", "1Z0Q", "1LE2", "7ZET", "5ELI", "8E74", "3WSY", "2FIC", "3ZYK", 
+"1CR8", "1PU0", "1P0F", "5OAT", "4I1F", "2JK4", "1J3S", "1G5M", "1F16", "1PAU", "1JXQ", "1TNF", "6NPY", "1UC6", "1IBC", "2Z65", "1SVC", "2YRQ", "1BE9", "1BYN", "1PK8"]
 
