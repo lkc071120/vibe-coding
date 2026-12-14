@@ -1,0 +1,2 @@
+week04에 저장되어있는 각 질병단백질 결과 파일에 들어가시면 각각의 engine.py, step1.py, step2.py가 있습니다. (각 질병단백질은 step1.py의 PDB ID 입력값에만 차이가 있습니다.)
+이 3가지 파일을 터미널 환경에 옮긴 후 python engine.py  ->  python step1.py  ->  python step2.py 를 차례대로 입력하면 코딩이 진행되어 결과가 출력됩니다. (결과물 = CSV 저장, 막대그래프 생성)
